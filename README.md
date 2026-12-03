@@ -22,7 +22,8 @@ The puzzles are line-solving-proof, so the solver searches:
   other way; cells fixed identically in both branches are forced too. Tight
   lines are probed first, then an exhaustive pass.
 - **DFS backtracking** — when probing stalls, branch on the most
-  constraining cell (largest minimum cascade) and recurse.
+  constraining cell (largest minimum cascade) and recurse. The branch
+  order tries the value that fixes more cells first.
 
 A count-based work budget (cell operations, never the wall clock) keeps the
 whole 10-puzzle set well inside the 60 s wall: puzzles that cannot be cracked
